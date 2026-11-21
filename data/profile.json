@@ -113,6 +113,25 @@
     {"name": "Deutsch", "level": "elementary"},
     {"name": "Français", "level": "elementary"}
   ],
+  "internship": "Open to internships: AI/ML research, computer vision, robotics & space tech, remote or on-site.",
+  "papers": [
+    {"id": "205542", "short": "Humanoid AI maturity",
+     "title": "Predicting AI Maturity and Commercial Readiness of Humanoid Robotic Systems",
+     "data": "52 platforms · 68 features", "metric": "F1 0.930", "metric_long": "Gradient Boosting weighted F1 0.930 ± 0.086 · 90.9% test accuracy",
+     "extra": "6 robot archetypes", "chart": "bars",
+     "pdf": "https://ijirt.org/publishedpaper/IJIRT205542_PAPER.pdf"},
+    {"id": "205543", "short": "AI exposure & mental growth",
+     "title": "AI Exposure and Human Mental-Growth Trajectories",
+     "data": "52,000 records · 9 regions", "metric": "99.71% val acc", "metric_long": "Logistic Regression 99.71% validation accuracy · macro-F1 0.9973",
+     "extra": "SHAP: wellbeing, social interaction, EI", "chart": "curve",
+     "pdf": "https://ijirt.org/publishedpaper/IJIRT205543_PAPER.pdf"},
+    {"id": "205545", "short": "AI specialization from skills",
+     "title": "Predicting AI Specialization Domains from Practitioner Skills",
+     "data": "30,000 profiles · 10 classes", "metric": "AUC 0.9352", "metric_long": "LightGBM 83.67% test accuracy · macro ROC-AUC 0.9352",
+     "extra": "leakage-controlled · SHAP", "chart": "roc",
+     "pdf": "https://ijirt.org/publishedpaper/IJIRT205545_PAPER.pdf"}
+  ],
+  "journal": "IJIRT · Vol 13 · Issue 1 · June 2026",
   "chess_elo": 1900,
   "journey": [
     {"when": "2024", "label": "SRMIST"},
