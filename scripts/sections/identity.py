@@ -104,4 +104,4 @@ def build(theme: str, data: dict) -> dict:
     title = (f"neofetch card for venky@srmist: {e['degree']}, {e['class_of']}; papers: {len(data['papers'])} IJIRT "
              f"(co-author); hobbies piano, art and craft, chess, hypercars; status: open to internships. A dotted "
              f"telescope slowly tracks a star.")
-    return {"identity/identity": frame(W, H, "".join(body), css, motion, title)}
+    return {"neofetch/neofetch": frame(W, H, "".join(body), css, motion, title)}

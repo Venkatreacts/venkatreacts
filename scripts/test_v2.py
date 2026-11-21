@@ -71,7 +71,7 @@ class V2(unittest.TestCase):
                          "notebook"} <= ids(s))
 
     def test_identity(self):
-        s = self.dark["identity/identity"]
+        s = self.dark["neofetch/neofetch"]
         t = texts(s)
         for needle in ("venky@srmist", "3 IJIRT", "open to internships"):
             self.assertIn(needle, t)

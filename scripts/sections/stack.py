@@ -1,4 +1,5 @@
-"""Systems matrix: each technology is a pill of dots that powers on in a left-to-right scan wave."""
+"""Systems matrix: each technology is a dotted pill with its brand glyph (or monogram), powering on in a scan wave."""
+import icons
 from svgkit import MONO, THEMES, esc, frame
 
 W, ROW, TOP = 1000, 54, 58
@@ -26,11 +27,11 @@ def build(theme: str, data: dict) -> dict:
              f'fill="{c["dim"]}">{esc(label.upper())}</text>']
         x = 200
         for k, t in enumerate(techs):
-            w = len(t) * 9.6 + 34
-            g.append(f'<g class="pl d{k}"><rect x="{x}" y="{y + 6}" width="{w:.0f}" height="30" rx="15" '
+            w = len(t) * 9.6 + 52
+            g.append(f'<g class="pl d{k}"><rect x="{x}" y="{y + 4}" width="{w:.0f}" height="34" rx="17" '
                      f'fill="url(#dots)" stroke="{a}" stroke-opacity=".7"/>'
-                     f'<circle cx="{x + 14}" cy="{y + 21}" r="3" fill="{a}"/>'
-                     f'<text x="{x + 24}" y="{y + 26}" font-family="{MONO}" font-size="15" '
+                     + icons.tile(t, x + 6, y + 10, 22, theme) +
+                     f'<text x="{x + 36}" y="{y + 26}" font-family="{MONO}" font-size="15" '
                      f'fill="{c["text"]}">{esc(t)}</text></g>')
             x += w + 10
         body.append(f'<g class="row">{"".join(g)}</g>')
