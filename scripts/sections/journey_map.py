@@ -4,18 +4,18 @@ import math
 from svgkit import MONO, SERIF, esc, frame
 
 W, H = 1000, 380
-PTS = [(90, 250), (250, 150), (420, 270), (590, 140), (750, 260), (910, 150)]
+PTS = [(90, 250), (250, 150), (420, 270), (590, 140), (740, 260), (860, 160)]
 PER_SEG = 6
 
 
 def build(theme: str, data: dict) -> dict:
     paper, ink, accent = (("#EAD9B0", "#4A3520", "#8C2F1B") if theme == "light"
-                          else ("#221B12", "#E2CFA2", "#E07A4F"))
+                          else ("#2A2117", "#E2CFA2", "#E07A4F"))
     stops = data["journey"]
     pts = PTS[:len(stops)]
     body = [
         f'<defs><radialGradient id="age" cx="50%" cy="50%" r="75%"><stop offset=".6" stop-color="{paper}"/>'
-        f'<stop offset="1" stop-color="{ink}" stop-opacity=".25"/></radialGradient></defs>',
+        f'<stop offset="1" stop-color="{"#000" if theme == "dark" else ink}" stop-opacity="{".45" if theme == "dark" else ".25"}"/></radialGradient></defs>',
         f'<rect width="{W}" height="{H}" rx="14" fill="{paper}"/>',
         f'<rect width="{W}" height="{H}" rx="14" fill="url(#age)"/>',
         f'<rect x="10" y="10" width="{W - 20}" height="{H - 20}" rx="8" fill="none" stroke="{ink}" '

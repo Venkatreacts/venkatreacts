@@ -214,7 +214,7 @@ I'm **Venkatanathan O R V (Venky)**, a 3rd-year **B.Tech CSE (AI & ML)** student
                  .
                 / \        $ ./transmit --to=you
                |VNK|       > mission: build intelligent systems
-               |   |       > status : open to research & internships
+               |   |       > status : building · researching · looking up
               /| 9¾|\      > reply  : vo6649@srmist.edu.in
              /_|___|_\
                /\ /\
