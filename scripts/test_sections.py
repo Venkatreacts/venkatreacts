@@ -30,5 +30,20 @@ class HeroButtons(unittest.TestCase):
                 self.assertEqual(label, label.upper())
 
 
+class TerminalPatches(unittest.TestCase):
+    def test_terminal_lines(self):
+        for t in ("dark", "light"):
+            s = asset("terminal/terminal", t)
+            for needle in ("$ whoami", "$ cat status.txt", "$ ./now --researching", "$ ls awards/",
+                           "$ lumos", "SRMIST &#x27;28" if "&#x27;" in s else "SRMIST '28"):
+                self.assertIn(needle, s)
+
+    def test_patches_unique(self):
+        bodies = [asset(f"patches/patch-0{i}") for i in range(1, 7)]
+        self.assertEqual(len(set(bodies)), 6)
+        for b in bodies:
+            self.assertIn('class="orbit"', b)
+
+
 if __name__ == "__main__":
     unittest.main()
