@@ -111,7 +111,7 @@ def _card(p: dict, i: int, theme: str) -> str:
                 f'fill="{stc}">{st}</text>')
     body.append(f'<text x="24" y="122" font-family="{MONO}" font-size="12" letter-spacing="2" fill="{c["dim"]}">'
                 f'OBJECTIVE</text>')
-    for j, line in enumerate(textwrap.wrap(p["question"], 54)[:2]):
+    for j, line in enumerate(textwrap.wrap(p["question"], 48)[:2]):
         body.append(f'<text x="24" y="{142 + j * 19}" font-family="{SANS}" font-size="15" fill="{c["text"]}">'
                     f'{esc(line)}</text>')
     body.append(f'<rect x="{VX}" y="{VY}" width="{VW}" height="{VH + 6}" rx="8" fill="{c["void"]}" '

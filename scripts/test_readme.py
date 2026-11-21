@@ -35,6 +35,19 @@ class Readme(unittest.TestCase):
         for p in build.load_data()["projects"]:
             self.assertIn(p["name"], text)
 
+    def test_v2_sections_and_facts(self):
+        data = build.load_data()
+        text = re.sub(r"<[^>]+>", " ", README)
+        self.assertIn(data["internship"], text)
+        for p in data["papers"]:
+            self.assertIn(p["pdf"], README)
+            self.assertIn(f"assets/papers/ijirt-{p['id']}-light.svg", README)
+        for p in data["projects"]:
+            self.assertIn(f"assets/dossier/{p['id'].lower()}-light.svg", README)
+        for a in ("assets/lab/lab-light.svg", "assets/neofetch/neofetch-light.svg", "assets/buttons/hire-light.svg",
+                  "assets/dividers/03-light.svg"):
+            self.assertIn(a, README)
+
     def test_no_vercel_widgets(self):
         self.assertNotIn("github-readme-stats", README)
 
