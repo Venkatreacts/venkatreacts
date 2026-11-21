@@ -108,12 +108,12 @@ I'm **Venkatanathan O R V (Venky)**, a 3rd-year **B.Tech CSE (AI & ML)** student
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/observatory/observatory-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/observatory/observatory-light.svg">
-  <img src="assets/observatory/observatory-light.svg" width="100%" alt="A sweeping radio dish feeding four readouts: IJIRT paper (F1 0.930, 90.9% accuracy), NASA citizen science, ISRO IRSS geodata, UROP depth completion.">
+  <img src="assets/observatory/observatory-light.svg" width="100%" alt="A sweeping radio dish feeding four readouts: IJIRT paper (F1 0.930, 90.9% accuracy), NASA citizen science, ISRO IRSS geodata course, UROP depth completion.">
 </picture>
 
 - **IJIRT 2026 (co-author):** *Predicting AI Maturity and Commercial Readiness of Humanoid Robotic Systems*. Gradient Boosting reached **0.930 ± 0.086 weighted F1** and **90.9%** test accuracy; Random Forest regression reached R² = 0.615. [Read the paper ↗](https://ijirt.org/publishedpaper/IJIRT205542_PAPER.pdf)
 - **NASA Citizen Science (ongoing):** contributing data analysis and observations to a NASA-supported project.
-- **ISRO IRSS:** AI/ML for geodata analysis and image processing.
+- **ISRO IRSS course:** AI/ML for geodata analysis and image processing.
 - **UROP:** depth completion models for real-time, digital-twin pipelines.
 - **Also orbiting:** [Project Zenith: Celestial Eye](https://github.com/Venkatreacts/project-zenith-celestial-eye), a real-time celestial radar for satellites, planets and constellations.
 

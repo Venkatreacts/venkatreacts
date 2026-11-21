@@ -31,6 +31,9 @@ class Telemetry(unittest.TestCase):
             self.assertIn(str((date(2026, 11, 21) - date(2024, 8, 1)).days), s)
             self.assertEqual(check_svg_text(s), [])
 
+    def test_query_public_only(self):
+        self.assertIn("privacy:PUBLIC", telemetry.QUERY)
+
     def test_streak(self):
         today = date(2026, 11, 21)
         days = [(date(2026, 11, d), c) for d, c in [(16, 1), (17, 0), (18, 3), (19, 2), (20, 5), (21, 4)]]

@@ -21,7 +21,7 @@ W, H = 1000, 300
 QUERY = """query($login:String!){user(login:$login){
  contributionsCollection{totalCommitContributions contributionCalendar{weeks{contributionDays{contributionCount date}}}}
  pullRequests{totalCount}
- repositories(first:100,ownerAffiliations:OWNER,isFork:false){totalCount nodes{stargazerCount
+ repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){totalCount nodes{stargazerCount
   languages(first:5,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}}}}"""
 
 
