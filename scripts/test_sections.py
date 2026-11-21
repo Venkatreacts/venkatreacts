@@ -69,5 +69,57 @@ class ObservatoryWinsStack(unittest.TestCase):
                 self.assertIn(f">{t}<", s)
 
 
+class FandomFooter(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = build.load_data()
+
+    def test_lights_spell(self):
+        s = asset("eggs/lights")
+        for ch in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
+            self.assertEqual(s.count(f'class="bulb b-{ch}"'), 1, ch)
+        seq = re.search(r'data-seq="([A-Z ]+)"', s).group(1)
+        self.assertIn("HIRE ME", seq)
+        self.assertIn("RUN CODE", seq)
+        for ch in set("HIREMERUNCODE"):
+            self.assertIn(f"@keyframes k{ch}", s)
+
+    def test_notebook(self):
+        for t in ("dark", "light"):
+            s = asset("eggs/notebook", t)
+            self.assertIn("cardio_risk_model.fit()", s)
+            self.assertGreaterEqual(s.count('class="rule"'), 4)
+            self.assertIn('class="apple', s)
+
+    def test_map_stops_in_order(self):
+        s = asset("eggs/map")
+        stops = re.findall(r'class="stop"[^>]*data-label="([^"]+)"', s)
+        self.assertEqual(stops, [j["label"].replace("&", "&amp;") for j in self.data["journey"]])
+        self.assertIn('class="steps"', s)
+
+    def test_footer(self):
+        s = asset("footer/footer")
+        self.assertIn("mischief managed · signal acquired", s)
+        self.assertIn("KEEP LOOKING UP", s)
+
+    def test_upside_down_and_sidequests(self):
+        self.assertIn("THE UPSIDE DOWN", asset("eggs/upside-down"))
+        sq = asset("eggs/sidequests")
+        self.assertIn("1900", sq)
+        self.assertIn("日本語", sq)
+        self.assertIn("<svg", asset("eggs/apple"))
+
+    def test_wide_panels_fit(self):
+        for name in ("eggs/sidequests", "stack/stack"):
+            s = asset(name)
+            for x, w in re.findall(r'<rect x="([\d.]+)" y="[\d.]+" width="([\d.]+)"', s):
+                self.assertLessEqual(float(x) + float(w), 990, (name, x, w))
+
+    def test_no_franchise_names(self):
+        bad = re.compile(r"Stranger Things|Death Note|Harry Potter|Hogwarts|Netflix|Ryuk|Kira\b|Marauder", re.I)
+        for p in build.ASSETS.rglob("*.svg"):
+            self.assertIsNone(bad.search(p.read_text(encoding="utf-8")), p.name)
+
+
 if __name__ == "__main__":
     unittest.main()
