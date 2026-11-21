@@ -217,14 +217,15 @@ def build(theme: str, data: dict) -> dict:
     css = (".cd{opacity:0}.c0{opacity:1}.st{opacity:.75}.flm,.sm{opacity:0}"
            ".sat{offset-path:path('M840 70a90 26 -12 1 0 180 0a90 26 -12 1 0 -180 0')}"
            ".s0{offset-distance:10%}.s1{offset-distance:43%}.s2{offset-distance:76%}"
-           ".stn{offset-path:path('M-60 76Q500 6 1060 70');offset-distance:38%;offset-rotate:auto}"
+           ".stn{offset-path:path('M420 112Q700 8 1060 40');offset-distance:30%;offset-rotate:auto}"
            ".dust{opacity:0}.arm{transform-box:view-box;transform-origin:" + f"{CX - 62}px {BASE - 196}px" + "}")
     motion = (
         ".st1{animation:tw 4s ease-in-out infinite}.st2{animation:tw 6s ease-in-out infinite 1s}"
         "@keyframes tw{50%{opacity:.15}}"
         ".sat{animation:orb 22s linear infinite}.s1{animation-delay:-7.3s}.s2{animation-delay:-14.6s}"
         "@keyframes orb{from{offset-distance:0%}to{offset-distance:100%}}"
-        ".stn{animation:stn 38s linear infinite}@keyframes stn{from{offset-distance:0%}to{offset-distance:100%}}"
+        ".stn{animation:stn 30s linear infinite}@keyframes stn{0%{offset-distance:0%;opacity:0}"
+        "8%,90%{opacity:1}100%{offset-distance:100%;opacity:0}}"
         ".blink{animation:bl 1.6s steps(1) infinite}.b2{animation-delay:.5s}.b3{animation-delay:1.1s}"
         ".beam{animation:bl 1.2s steps(1) infinite}@keyframes bl{50%{opacity:.15}}"
         ".dome{animation:dm 5s ease-in-out infinite}@keyframes dm{50%{fill-opacity:.24}}"

@@ -5,28 +5,31 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero/hero-light.svg">
-    <img src="assets/hero/hero-light.svg" width="100%" alt="Venkatanathan O R V — AI/ML, research and space systems. A rocket lifts off from launch pad 9¾ as the name resolves out of a dotted starfield.">
+    <img src="assets/hero/hero-light.svg" width="100%" alt="Venkatanathan O R V — AI/ML, research and space systems, open for internships. An orbiter stack lifts off from launch pad 9¾ beside a dome colony, a six-wheel rover, a space station and satellites.">
   </picture>
 </p>
 
 <p align="center">
+  <a href="mailto:vo6649@srmist.edu.in?subject=Internship%20opportunity%20for%20Venky"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/hire-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/hire-light.svg"><img src="assets/buttons/hire-light.svg" height="40" alt="Hire for an internship: email Venky"></picture></a>
   <a href="https://www.linkedin.com/in/venkatreacts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-light.svg" height="40" alt="LinkedIn: venkatreacts"></picture></a>
   <a href="https://x.com/Venkatreacts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/x-light.svg"><img src="assets/buttons/x-light.svg" height="40" alt="X / Twitter: @Venkatreacts"></picture></a>
   <a href="mailto:vo6649@srmist.edu.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/mail-light.svg"><img src="assets/buttons/mail-light.svg" height="40" alt="Email: vo6649@srmist.edu.in"></picture></a>
   <a href="assets/docs/Venkatanathan-ORV-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/resume-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/resume-light.svg"><img src="assets/buttons/resume-light.svg" height="40" alt="Download résumé (PDF)"></picture></a>
 </p>
 
+<p align="center"><b>Open to internships: AI/ML research, computer vision, robotics & space tech, remote or on-site.</b></p>
+
 <p align="center"><sub>
-  <a href="#t-0">T-0</a> · <a href="#mission-log">MISSION LOG</a> · <a href="#observatory">OBSERVATORY</a> · <a href="#wins">WINS</a> · <a href="#systems">SYSTEMS</a> · <a href="#telemetry">TELEMETRY</a> · <a href="#arcade">ARCADE</a> · <a href="#upside-down">▼ THE UPSIDE DOWN</a>
+  <a href="#identity">IDENTITY</a> · <a href="#lab">THE LAB</a> · <a href="#mission-log">MISSION LOG</a> · <a href="#publications">PUBLICATIONS</a> · <a href="#observatory">OBSERVATORY</a> · <a href="#wins">WINS</a> · <a href="#systems">SYSTEMS</a> · <a href="#telemetry">TELEMETRY</a> · <a href="#arcade">ARCADE</a> · <a href="#upside-down">▼ THE OTHER SIDE</a>
 </sub></p>
 
-<a id="t-0"></a>
-## ⌁ T-0 · Identity
+<a id="identity"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/01-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dividers/01-light.svg"><img src="assets/dividers/01-light.svg" width="100%" alt="Section 01: identity"></picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal/terminal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal/terminal-light.svg">
-  <img src="assets/terminal/terminal-light.svg" width="100%" alt="Terminal session: whoami, status (B.Tech CSE AI and ML, 3rd year, SRMIST '28), current research, awards, and a final lumos command that lights the window.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch/neofetch-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/neofetch/neofetch-light.svg">
+  <img src="assets/neofetch/neofetch-light.svg" width="100%" alt="neofetch card for venky@srmist: B.Tech CSE (AI and ML), SRMIST '28, 3rd year; focus multimodal AI, computer vision, space; 3 IJIRT papers; hobbies piano, art and craft, chess 1900, cars; status open to internships. A dotted telescope tracks a star.">
 </picture>
 
 I'm **Venkatanathan O R V (Venky)**, a 3rd-year **B.Tech CSE (AI & ML)** student at **SRMIST** (2024–2028), working where machine intelligence meets the physical world: medical imaging, depth perception, scientific data and space systems.
@@ -36,74 +39,88 @@ I'm **Venkatanathan O R V (Venky)**, a 3rd-year **B.Tech CSE (AI & ML)** student
 | 🫀 **Undergraduate Researcher** | Multimodal deep learning for early cardiovascular-risk prediction with explainable AI (XAI) |
 | 🛰️ **UROP** | AI depth completion: dense depth maps from sparse sensor data, for digital-twin systems |
 | ⚡ **NVIDIA student program** | Technical Developer, Futuristic AI Society of Technology: GPU computing and AI acceleration |
-| 📄 **Published** | [IJIRT 2026](https://ijirt.org/publishedpaper/IJIRT205542_PAPER.pdf): ML analysis of humanoid-robot AI maturity (F1 0.930) |
+| 📄 **Published** | [3 co-authored IJIRT papers](#publications) (Vol 13, Issue 1, June 2026) |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal/terminal-light.svg">
+  <img src="assets/terminal/terminal-light.svg" width="100%" alt="Terminal session: whoami, status (B.Tech CSE AI and ML, 3rd year, SRMIST '28), current research, awards, and a final lumos command that lights the window.">
+</picture>
+
+<a id="lab"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/02-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dividers/02-light.svg"><img src="assets/dividers/02-light.svg" width="100%" alt="Section 02: the lab"></picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lab/lab-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/lab/lab-light.svg">
+  <img src="assets/lab/lab-light.svg" width="100%" alt="Venky's Lab, an original pixel-art room at night: a telescope at the window, a desk with code and telemetry monitors, Venky typing in a plaid shirt, an upright piano with floating notes, an easel mid-painting, a shelf with rocket, satellite and hypercar models, a hypercar poster, a chess table, a sleeping cat and blinking string lights.">
+</picture>
+
+<p align="center"><sub>Where it all happens: code on the left screen, telemetry on the right, piano in the corner, telescope pointed at the sky.</sub></p>
 
 <a id="mission-log"></a>
-## ⌁ Mission log
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/03-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dividers/03-light.svg"><img src="assets/dividers/03-light.svg" width="100%" alt="Section 03: mission log"></picture>
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/patches/patch-01-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patches/patch-01-light.svg"><img src="assets/patches/patch-01-light.svg" width="88" alt="VNK-01 Noise Trap mission patch"></picture><br>
-      <sub>VNK-01 · SCIENTIFIC COMPUTING · NASA DATA</sub>
-      <h3>Noise Trap</h3>
-      Can a detected climate trend survive autocorrelation-aware testing?<br><br>
-      <b>32.0% → 3.8%</b> false alarms<br><sub>usual test vs corrected method, documented simulation</sub><br><br>
-      <a href="https://noise-trap.vercel.app">↗ live</a> · <a href="https://github.com/Venkatreacts/astronomy-of-the-arcane">↗ source</a><br>
-      <sub>Python · Statistics · NASA POWER / Giovanni · MCP</sub>
+    <td width="50%" valign="top">
+      <a href="https://noise-trap.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dossier/vnk-01-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dossier/vnk-01-light.svg"><img src="assets/dossier/vnk-01-light.svg" width="100%" alt="VNK-01 Noise Trap, live: can a detected climate trend survive autocorrelation-aware testing? False alarms drop from 32.0% to 3.8%."></picture></a>
+      <sub><b>Noise Trap</b> · <a href="https://noise-trap.vercel.app">↗ live</a> · <a href="https://github.com/Venkatreacts/astronomy-of-the-arcane">↗ source</a></sub>
     </td>
-    <td width="33%" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/patches/patch-02-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patches/patch-02-light.svg"><img src="assets/patches/patch-02-light.svg" width="88" alt="VNK-02 Q-DRIFT mission patch"></picture><br>
-      <sub>VNK-02 · QUANTUM MACHINE LEARNING</sub>
-      <h3>Q-DRIFT</h3>
-      Adapt anomaly detection when spacecraft telemetry drifts.<br><br>
-      <b>Drift-aware quantum kernels</b><br><sub>online drift detection + candidate encoding library</sub><br><br>
-      <a href="https://qdrift-console.vercel.app">↗ console</a> · <a href="https://github.com/Venkatreacts/Q-DRIFT">↗ source</a><br>
-      <sub>Quantum ML · PennyLane · ADWIN · Telemetry</sub>
-    </td>
-    <td width="33%" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/patches/patch-03-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patches/patch-03-light.svg"><img src="assets/patches/patch-03-light.svg" width="88" alt="VNK-03 BikeCast mission patch"></picture><br>
-      <sub>VNK-03 · TIME-SERIES ML</sub>
-      <h3>BikeCast</h3>
-      Explore demand patterns for shared urban mobility.<br><br>
-      <b>HMM · Kalman · ensemble leaderboard</b><br><sub>tested, reproducible model checks</sub><br><br>
-      <a href="https://bikecast.streamlit.app">↗ demo</a> · <a href="https://github.com/Venkatreacts/bikecast">↗ source</a><br>
-      <sub>Python · Streamlit · HMM · Kalman · Ensembles</sub>
+    <td width="50%" valign="top">
+      <a href="https://qdrift-console.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dossier/vnk-02-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dossier/vnk-02-light.svg"><img src="assets/dossier/vnk-02-light.svg" width="100%" alt="VNK-02 Q-DRIFT, live: drift-aware quantum kernels for anomaly detection when spacecraft telemetry drifts."></picture></a>
+      <sub><b>Q-DRIFT</b> · <a href="https://qdrift-console.vercel.app">↗ console</a> · <a href="https://github.com/Venkatreacts/Q-DRIFT">↗ source</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/patches/patch-04-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patches/patch-04-light.svg"><img src="assets/patches/patch-04-light.svg" width="88" alt="VNK-04 PlaceGuard mission patch"></picture><br>
-      <sub>VNK-04 · NETWORK SECURITY · SYSTEMS</sub>
-      <h3>PlaceGuard</h3>
-      Design a resilient, zero-trust campus placement network.<br><br>
-      <b>11 tested scenarios</b><br><sub>two sites · VLANs · IPsec · isolated RFID IoT segment</sub><br><br>
-      <a href="https://github.com/Venkatreacts/PlaceGuard-CN-Project">↗ source</a><br>
-      <sub>Cisco Packet Tracer · IPsec · VLAN · Firewalls</sub>
+    <td width="50%" valign="top">
+      <a href="https://bikecast.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dossier/vnk-03-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dossier/vnk-03-light.svg"><img src="assets/dossier/vnk-03-light.svg" width="100%" alt="VNK-03 BikeCast, live: demand forecasting for shared urban mobility with HMM, Kalman filters and an ensemble leaderboard."></picture></a>
+      <sub><b>BikeCast</b> · <a href="https://bikecast.streamlit.app">↗ demo</a> · <a href="https://github.com/Venkatreacts/bikecast">↗ source</a></sub>
     </td>
-    <td width="33%" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/patches/patch-05-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patches/patch-05-light.svg"><img src="assets/patches/patch-05-light.svg" width="88" alt="VNK-05 Crop Disease Detection mission patch"></picture><br>
-      <sub>VNK-05 · COMPUTER VISION · SIH'25</sub>
-      <h3>Crop Disease Detection</h3>
-      Diagnose crop disease from a single leaf photo, fast enough for the field.<br><br>
-      <b>92% accuracy · &lt;2 s / image</b><br><sub>10+ classes · 5,000+ leaf images</sub><br><br>
-      <kbd>◼ CLASSIFIED · source private</kbd><br>
-      <sub>Python · Computer Vision · Streamlit · SQLite</sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Venkatreacts/PlaceGuard-CN-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dossier/vnk-04-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dossier/vnk-04-light.svg"><img src="assets/dossier/vnk-04-light.svg" width="100%" alt="VNK-04 PlaceGuard, open source: a resilient zero-trust campus placement network, two sites with VLANs, an IPsec tunnel and an isolated IoT segment; 11 tested scenarios."></picture></a>
+      <sub><b>PlaceGuard</b> · <a href="https://github.com/Venkatreacts/PlaceGuard-CN-Project">↗ source</a></sub>
     </td>
-    <td width="33%" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/patches/patch-06-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patches/patch-06-light.svg"><img src="assets/patches/patch-06-light.svg" width="88" alt="VNK-06 EMI Risk Prediction mission patch"></picture><br>
-      <sub>VNK-06 · ML · SYSTEMS IN C++</sub>
-      <h3>EMI Risk Prediction</h3>
-      Flag borrowers drifting toward EMI default before it happens.<br><br>
-      <b>0.88 AUC-ROC</b><br><sub>25% faster feature extraction · 15% fewer false flags</sub><br><br>
-      <kbd>◼ CLASSIFIED · source private</kbd><br>
-      <sub>C++ · Machine Learning · Data Structures · Statistics</sub>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dossier/vnk-05-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dossier/vnk-05-light.svg"><img src="assets/dossier/vnk-05-light.svg" width="100%" alt="VNK-05 Crop Disease Detection, classified: diagnose crop disease from a single leaf photo; 92% accuracy, under 2 seconds per image."></picture>
+      <sub><b>Crop Disease Detection</b> · <kbd>◼ CLASSIFIED · source private</kbd> · Smart India Hackathon '25</sub>
+    </td>
+    <td width="50%" valign="top">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dossier/vnk-06-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dossier/vnk-06-light.svg"><img src="assets/dossier/vnk-06-light.svg" width="100%" alt="VNK-06 EMI Risk Prediction, classified: flag borrowers drifting toward EMI default; 0.88 AUC-ROC, built in C++."></picture>
+      <sub><b>EMI Risk Prediction</b> · <kbd>◼ CLASSIFIED · source private</kbd></sub>
     </td>
   </tr>
 </table>
 
+<a id="publications"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/04-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dividers/04-light.svg"><img src="assets/dividers/04-light.svg" width="100%" alt="Section 04: publications"></picture>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ijirt.org/publishedpaper/IJIRT205542_PAPER.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/papers/ijirt-205542-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/papers/ijirt-205542-light.svg"><img src="assets/papers/ijirt-205542-light.svg" width="100%" alt="IJIRT205542: Predicting AI maturity and commercial readiness of humanoid robotic systems. 52 platforms, 68 features; Gradient Boosting weighted F1 0.930."></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ijirt.org/publishedpaper/IJIRT205543_PAPER.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/papers/ijirt-205543-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/papers/ijirt-205543-light.svg"><img src="assets/papers/ijirt-205543-light.svg" width="100%" alt="IJIRT205543: AI exposure and human mental-growth trajectories. 52,000 records across 9 regions; Logistic Regression 99.71% validation accuracy."></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://ijirt.org/publishedpaper/IJIRT205545_PAPER.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/papers/ijirt-205545-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/papers/ijirt-205545-light.svg"><img src="assets/papers/ijirt-205545-light.svg" width="50%" alt="IJIRT205545: Predicting AI specialization domains from practitioner skills. 30,000 profiles, 10 classes; LightGBM macro ROC-AUC 0.9352."></picture></a>
+    </td>
+  </tr>
+</table>
+
+**All three:** IJIRT · Vol 13 · Issue 1 · June 2026 · co-author
+
+- **[Humanoid AI maturity](https://ijirt.org/publishedpaper/IJIRT205542_PAPER.pdf):** scores 52 humanoid platforms on 68 features to predict AI maturity and commercial readiness. Gradient Boosting reached **0.930 ± 0.086 weighted F1** and 90.9% test accuracy, and the study maps 6 robot archetypes.
+- **[AI exposure & mental growth](https://ijirt.org/publishedpaper/IJIRT205543_PAPER.pdf):** models how AI exposure relates to human mental-growth trajectories across 52,000 records in 9 regions. Logistic Regression reached **99.71%** validation accuracy (macro-F1 0.9973), and SHAP points to wellbeing, social interaction and emotional intelligence.
+- **[AI specialization from skills](https://ijirt.org/publishedpaper/IJIRT205545_PAPER.pdf):** predicts which of 10 AI specialization domains a practitioner works in from their skills, over 30,000 profiles. LightGBM reached **83.67%** test accuracy and **0.9352** macro ROC-AUC, with leakage controls and SHAP explanations.
+
 <a id="observatory"></a>
-## ⌁ Observatory · research
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/05-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dividers/05-light.svg"><img src="assets/dividers/05-light.svg" width="100%" alt="Section 05: observatory"></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/observatory/observatory-dark.svg">
@@ -111,14 +128,13 @@ I'm **Venkatanathan O R V (Venky)**, a 3rd-year **B.Tech CSE (AI & ML)** student
   <img src="assets/observatory/observatory-light.svg" width="100%" alt="A sweeping radio dish feeding four readouts: IJIRT paper (F1 0.930, 90.9% accuracy), NASA citizen science, ISRO IRSS geodata course, UROP depth completion.">
 </picture>
 
-- **IJIRT 2026 (co-author):** *Predicting AI Maturity and Commercial Readiness of Humanoid Robotic Systems*. Gradient Boosting reached **0.930 ± 0.086 weighted F1** and **90.9%** test accuracy; Random Forest regression reached R² = 0.615. [Read the paper ↗](https://ijirt.org/publishedpaper/IJIRT205542_PAPER.pdf)
 - **NASA Citizen Science (ongoing):** contributing data analysis and observations to a NASA-supported project.
 - **ISRO IRSS course:** AI/ML for geodata analysis and image processing.
 - **UROP:** depth completion models for real-time, digital-twin pipelines.
 - **Also orbiting:** [Project Zenith: Celestial Eye](https://github.com/Venkatreacts/project-zenith-celestial-eye), a real-time celestial radar for satellites, planets and constellations.
 
 <a id="wins"></a>
-## ⌁ Constellation of wins
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/06-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dividers/06-light.svg"><img src="assets/dividers/06-light.svg" width="100%" alt="Section 06: wins"></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/constellation/constellation-dark.svg">
@@ -137,16 +153,16 @@ I'm **Venkatanathan O R V (Venky)**, a 3rd-year **B.Tech CSE (AI & ML)** student
 </details>
 
 <a id="systems"></a>
-## ⌁ Systems matrix
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/07-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dividers/07-light.svg"><img src="assets/dividers/07-light.svg" width="100%" alt="Section 07: systems"></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-light.svg">
-  <img src="assets/stack/stack-light.svg" width="100%" alt="Tech stack as dotted pills: Languages C, C++, Python, Java, Swift, SQL; ML/AI PyTorch, TensorFlow, OpenCV, LangChain, RAG, NLP; Web MERN, REST APIs, Streamlit, React; Robotics Embedded C, ROS, Arduino, Avionics; Tools Git, Linux, CUDA, AutoCAD, UI/UX; Frontier Qiskit, Quantum ML, Genetic Algorithms, Agentic AI.">
+  <img src="assets/stack/stack-light.svg" width="100%" alt="Tech stack with brand icons: Languages C, C++, Python, Java, Swift, SQL; ML/AI PyTorch, TensorFlow, OpenCV, LangChain, RAG, NLP; Web MERN, REST APIs, Streamlit, React; Robotics Embedded C, ROS, Arduino, Avionics; Tools Git, Linux, CUDA, AutoCAD, UI/UX; Frontier Qiskit, Quantum ML, Genetic Algorithms, Agentic AI.">
 </picture>
 
 <a id="telemetry"></a>
-## ⌁ Live telemetry
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/08-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dividers/08-light.svg"><img src="assets/dividers/08-light.svg" width="100%" alt="Section 08: telemetry"></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/live/telemetry-dark.svg">
@@ -155,7 +171,7 @@ I'm **Venkatanathan O R V (Venky)**, a 3rd-year **B.Tech CSE (AI & ML)** student
 </picture>
 
 <a id="arcade"></a>
-## ⌁ Arcade deck
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/09-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dividers/09-light.svg"><img src="assets/dividers/09-light.svg" width="100%" alt="Section 09: arcade"></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Venkatreacts/Venkatreacts/output/pacman-contribution-graph-dark.svg">
@@ -172,13 +188,13 @@ I'm **Venkatanathan O R V (Venky)**, a 3rd-year **B.Tech CSE (AI & ML)** student
 <p align="center"><sub><img src="assets/eggs/apple-light.svg" height="18" alt="red apple"> fed daily by GitHub Actions · every commit is an apple</sub></p>
 
 <a id="upside-down"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/10-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dividers/10-light.svg"><img src="assets/dividers/10-light.svg" width="100%" alt="Section 10: the other side"></picture>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/eggs/upside-down-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/eggs/upside-down-light.svg">
   <img src="assets/eggs/upside-down-light.svg" width="100%" alt="THE UPSIDE DOWN: the starfield mirrors into a red world with drifting spores. Everything below is the other side.">
 </picture>
-
-## ⌁ ʇxǝu sǝɯoɔ ʇɐɥʍ · the other side
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/eggs/lights-dark.svg">
@@ -189,32 +205,28 @@ I'm **Venkatanathan O R V (Venky)**, a 3rd-year **B.Tech CSE (AI & ML)** student
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/eggs/notebook-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/eggs/notebook-light.svg">
-  <img src="assets/eggs/notebook-light.svg" width="100%" alt="A black notebook. A line writes itself: cardio_risk_model.fit(), cause of success: held-out validation. Then the rules of the notebook, while a red apple rolls past.">
+  <img src="assets/eggs/notebook-light.svg" width="100%" alt="A black notebook titled 'the notebook' in hand-drawn blackletter. A line writes itself: cardio_risk_model.fit(), cause of success: held-out validation. The rules follow while a suited figure with a red tie raises a pen, feathers drift down and a red apple rolls past.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/eggs/map-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/eggs/map-light.svg">
-  <img src="assets/eggs/map-light.svg" width="100%" alt="A parchment map with footprints walking the journey: SRMIST 2024, SCOUTs avionics, CINTEL and the NVIDIA program, IEEE and HackerRank, NASA and the IJIRT paper, research internship in August 2026.">
+  <img src="assets/eggs/map-light.svg" width="100%" alt="A parchment map with footprints walking the journey: SRMIST 2024, SCOUTs avionics, CINTEL and the NVIDIA program, IEEE and HackerRank, NASA and the IJIRT papers, research internship in August 2026.">
 </picture>
 
-<details>
-<summary><b>Side quests</b> · chess, languages</summary>
-<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/eggs/sidequests-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/eggs/sidequests-light.svg">
-  <img src="assets/eggs/sidequests-light.svg" width="100%" alt="A chess opening plays out; chess rating 1900; languages: English, Tamil, Hindi, Japanese N5, German and French.">
+  <img src="assets/eggs/sidequests-light.svg" width="100%" alt="Side quests: a chess opening plays out beside a 1900 rating; a piano keyboard plays a short motif; brush strokes paint in beside a palette and a folding origami crane; a hypercar garage with original Koenigsegg Jesko line art; languages English, Tamil, Hindi, Japanese N5, German and French.">
 </picture>
 
-♟️ [Challenge me on chess.com](https://www.chess.com/member/venkatreacts), rated ~1900 · 🗣️ English · தமிழ் · हिन्दी · 日本語 (N5) · Deutsch · Français
-</details>
+<p align="center"><sub>♟️ <a href="https://www.chess.com/member/venkatreacts">Challenge me on chess.com</a> · 🎹 piano · 🎨 art & craft · 🏎️ hypercars · 🗣️ English · தமிழ் · हिन्दी · 日本語 (N5) · Deutsch · Français</sub></p>
 
 ```text
                  .
                 / \        $ ./transmit --to=you
                |VNK|       > mission: build intelligent systems
-               |   |       > status : building · researching · looking up
+               |   |       > status : open to internships · AI/ML · CV · robotics & space
               /| 9¾|\      > reply  : vo6649@srmist.edu.in
              /_|___|_\
                /\ /\
@@ -227,4 +239,4 @@ I'm **Venkatanathan O R V (Venky)**, a 3rd-year **B.Tech CSE (AI & ML)** student
   <img src="assets/footer/footer-light.svg" width="100%" alt="A spacecraft beams a signal home to Earth. Keep looking up. Mischief managed, signal acquired.">
 </picture>
 
-<p align="center"><sub>Built from scratch with Python-generated SVG · respects <code>prefers-reduced-motion</code> · light & dark aware</sub></p>
+<p align="center"><sub>Built from scratch with Python-generated SVG · brand icons from Simple Icons (CC0) · respects <code>prefers-reduced-motion</code> · light & dark aware</sub></p>
