@@ -66,7 +66,7 @@
      "lines": ["Gradient Boosting F1 0.930 ± 0.086", "90.9% test accuracy · RF R² 0.615"]},
     {"tag": "NASA · 2026", "title": "Citizen science",
      "lines": ["Ongoing NASA-supported project", "data analysis + observations"]},
-    {"tag": "ISRO IRSS", "title": "AI/ML for geodata",
+    {"tag": "ISRO IRSS · COURSE", "title": "AI/ML for geodata",
      "lines": ["Geodata analysis", "image processing"]},
     {"tag": "UROP · 2026", "title": "Depth completion",
      "lines": ["Sparse sensors → dense depth", "for digital-twin systems"]}
