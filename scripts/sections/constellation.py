@@ -2,7 +2,7 @@
 from svgkit import MONO, SANS, THEMES, esc, frame, glow, fx, starfield
 
 W, H = 1000, 360
-POS = [(110, 90), (260, 210), (410, 100), (555, 230), (700, 110), (840, 225), (925, 90)]
+POS = [(110, 90), (260, 210), (410, 100), (555, 230), (700, 110), (840, 225), (880, 90)]
 
 
 def build(theme: str, data: dict) -> dict:

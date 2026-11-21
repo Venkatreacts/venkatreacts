@@ -38,7 +38,7 @@ def build(theme: str, data: dict) -> dict:
         x0 = 90 + (60 if len(row) < 9 else 0)
         xs = [x0 + i * 102 for i in range(len(row))]
         wire = "M40 %d " % (y - 6) + " ".join(f"Q{x - 51} {y + 10} {x} {y - 6}" for x in xs) + f" Q{W - 40} {y + 10} {W - 40} {y - 6}"
-        body.append(f'<path d="{wire}" fill="none" stroke="#2B2B2B" stroke-width="2"/>')
+        body.append(f'<path d="{wire}" fill="none" stroke="{"#5A4A3A" if theme == "dark" else "#2B2B2B"}" stroke-width="2"/>')
         for x, ch in zip(xs, row):
             col = BULB[k % len(BULB)]
             k += 1

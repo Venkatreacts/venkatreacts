@@ -62,7 +62,7 @@
      "live": "", "repo": "", "classified": true, "glyph": "gauge"}
   ],
   "research": [
-    {"tag": "IJIRT · 2026", "title": "AI maturity of humanoid robots",
+    {"tag": "IJIRT · 2026", "title": "Humanoid AI maturity",
      "lines": ["Gradient Boosting F1 0.930 ± 0.086", "90.9% test accuracy · RF R² 0.615"]},
     {"tag": "NASA · 2026", "title": "Citizen science",
      "lines": ["Ongoing NASA-supported project", "data analysis + observations"]},

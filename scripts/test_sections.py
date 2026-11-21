@@ -61,6 +61,18 @@ class ObservatoryWinsStack(unittest.TestCase):
         wins = sum(a["tier"] == "winner" for a in self.data["awards"])
         self.assertEqual(s.count('class="star win"'), wins)
 
+    def test_constellation_labels_inside(self):
+        s = asset("constellation/constellation") + asset("eggs/map")
+        for x, size, txt in re.findall(r'<text x="([\d.]+)" y="[\d.]+" text-anchor="middle"[^>]*font-size="(\d+)"'
+                                       r'[^>]*>([^<]+)<', s):
+            half = len(txt) * int(size) * 0.56 / 2
+            self.assertGreaterEqual(float(x) - half, 10, txt)
+            self.assertLessEqual(float(x) + half, 990, txt)
+
+    def test_observatory_titles_fit(self):
+        for r in self.data["research"]:
+            self.assertLessEqual(len(r["title"]) * 21 * 0.56, 240, r["title"])  # panel text room left of bars
+
     def test_stack_rows(self):
         s = asset("stack/stack")
         self.assertEqual(s.count('class="row"'), len(self.data["stack"]))

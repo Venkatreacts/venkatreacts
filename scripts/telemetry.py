@@ -75,7 +75,7 @@ def render(stats: dict, theme: str, now: datetime) -> str:
             f'LIVE TELEMETRY · DOWNLINK {now:%Y-%m-%d} {now:%H:%M} UTC</text>',
             f'<text x="{W - 28}" y="40" text-anchor="end" font-family="{MONO}" font-size="14" fill="{c["saffron"]}">'
             f'MISSION ELAPSED T+{elapsed} DAYS</text>',
-            f'<circle class="live" cx="{W - 28 - 300}" cy="35" r="4" fill="{c["red"]}"/>']
+            f'<circle class="live" cx="{W - 28 - 268}" cy="35" r="4" fill="{c["red"]}"/>']
     tw = (W - 56 - 4 * 12) / 5
     for i, (label, val, col) in enumerate(tiles):
         x = 28 + i * (tw + 12)
