@@ -52,7 +52,7 @@ class Readme(unittest.TestCase):
         self.assertNotIn("github-readme-stats", README)
 
     def test_old_assets_removed(self):
-        for old in ("assets/identity", "assets/pixel", "assets/hero/hero-static.svg", "assets/footer/orbital-footer.svg"):
+        for old in ("assets/identity", "assets/patches", "assets/pixel", "assets/hero/hero-static.svg", "assets/footer/orbital-footer.svg"):
             self.assertFalse((ROOT / old).exists(), old)
 
 
