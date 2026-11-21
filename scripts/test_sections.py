@@ -45,5 +45,29 @@ class TerminalPatches(unittest.TestCase):
             self.assertIn('class="orbit"', b)
 
 
+class ObservatoryWinsStack(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = build.load_data()
+
+    def test_observatory_readouts(self):
+        s = asset("observatory/observatory")
+        for needle in ("0.930", "90.9%", "NASA", "ISRO IRSS", "depth", "Depth completion"):
+            self.assertIn(needle, s)
+
+    def test_constellation_stars(self):
+        s = asset("constellation/constellation")
+        self.assertEqual(len(re.findall(r'class="star( win)?"', s)), len(self.data["awards"]))
+        wins = sum(a["tier"] == "winner" for a in self.data["awards"])
+        self.assertEqual(s.count('class="star win"'), wins)
+
+    def test_stack_rows(self):
+        s = asset("stack/stack")
+        self.assertEqual(s.count('class="row"'), len(self.data["stack"]))
+        for techs in self.data["stack"].values():
+            for t in techs:
+                self.assertIn(f">{t}<", s)
+
+
 if __name__ == "__main__":
     unittest.main()
