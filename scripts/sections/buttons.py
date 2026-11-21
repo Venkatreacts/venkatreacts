@@ -10,10 +10,12 @@ DRAWN = {
                 "v-5.6c0-2.9-1.6-4.1-3.6-4.1-1.5 0-2.4.7-2.9 1.4V9.5z",
     "resume": "M5 1h10l5 5v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zm9 1.5V7h4.5zM7 11v1.6h10V11zm0 3.5v1.6"
               "h10v-1.6zm0 3.5v1.6h6V18zM7 7.5v1.6h5V7.5z",
+    "mail": "M3 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2.6V18h18V6.6l-9 6.2z"
+            "M4.2 6l7.8 5.4L19.8 6z",
     "hire": "M12 1c3.3 2.2 5 5.6 5 9.6V15l2.5 2.6V21L16 19.4h-1.5L13 22h-2l-1.5-2.6H8L4.5 21v-3.4L7 15v-4.4C7 6.6 8.7"
             " 3.2 12 1zm0 6.2a2 2 0 1 0 0 4 2 2 0 0 0 0-4z",
 }
-BRAND = {"x": "x", "mail": "gmail"}
+BRAND = {"x": "x"}  # mail uses a plain envelope: the address is the SRM one, not Gmail
 LABELS = {"linkedin": "LINKEDIN", "x": "X / TWITTER", "mail": "TRANSMIT MAIL", "resume": "RÉSUMÉ.PDF",
           "hire": "HIRE · INTERNSHIP"}
 ACCENT = {"linkedin": "cyan", "x": "violet", "mail": "saffron", "resume": "cyan", "hire": "saffron"}
