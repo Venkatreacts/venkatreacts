@@ -1,5 +1,7 @@
-"""Side quests v2: chess, piano, art & craft, hypercar garage (2x2 panels) and a language strip."""
+"""Side quests v2: chess, piano, art & craft, stargazing (2x2 panels) and a language strip."""
 import math
+
+import asciiart
 
 import dotfont
 from svgkit import MONO, SANS, THEMES, esc, frame
@@ -125,39 +127,9 @@ def _craft(c, theme):
     return "".join(out), motion, css
 
 
-def _garage(c, theme):
-    x0, y0 = P[3][0] + 40, P[3][1] + 190
-    body = ("M12 -20L8 -42L30 -50C90 -56 120 -62 150 -80C175 -94 215 -96 240 -88C270 -78 300 -62 330 -52"
-            "L372 -42C382 -38 384 -28 380 -20L332 -20A30 30 0 0 0 272 -20L112 -20A30 30 0 0 0 52 -20Z")
-    wheel = lambda cx: (f'<g transform="translate({cx} -22)"><circle r="22" fill="#0B0B10" stroke="{c["text"]}" '
-                        f'stroke-width="1.5"/><g class="spk">' + "".join(
-                            f'<path d="M0 0L{14 * math.cos(a * 1.2566):.1f} '
-                            f'{14 * math.sin(a * 1.2566):.1f}" stroke="{c["dim"]}" stroke-width="2"/>'
-                            for a in range(5)) + f'</g><circle r="4" fill="{c["saffron"]}"/></g>')
-    out = ['<g id="garage">',
-           "".join(f'<path class="sl l{i}" d="M{x0 - 20 + i * 37 % 90} {y0 - 30 - i * 13 % 60}h{40 + i * 9 % 30}" '
-                   f'stroke="{c["dim"]}" stroke-width="1.6" stroke-linecap="round"/>' for i in range(6)),
-           f'<path class="road" d="M{x0 - 20} {y0 + 2}H{x0 + 400}" stroke="{c["hairline"]}" stroke-width="2" '
-           f'stroke-dasharray="18 14"/>',
-           f'<g class="car" transform="translate({x0} {y0})"><path d="{body}" fill="{c["saffron"]}" '
-           f'fill-opacity=".14" stroke="{c["saffron"]}" stroke-width="2.4" stroke-linejoin="round"/>'
-           f'<path d="M160 -76C180 -88 215 -89 238 -82L262 -70L170 -68Z" fill="{c["cyan"]}" fill-opacity=".18" '
-           f'stroke="{c["text"]}" stroke-width="1.4"/>'
-           f'<path d="M120 -46C140 -50 160 -48 176 -40L150 -26L112 -30Z" fill="#0B0B10" stroke="{c["text"]}" '
-           f'stroke-width="1.2"/><path d="M40 -48L34 -74M58 -50L54 -74" stroke="{c["text"]}" stroke-width="2"/>'
-           f'<path d="M14 -76L76 -78L74 -71L16 -69Z" fill="{c["text"]}"/>'
-           f'<path d="M366 -40L378 -36" stroke="#FFF2C0" stroke-width="3" stroke-linecap="round"/>'
-           f'<path d="M180 -60H290" stroke="{c["saffron"]}" stroke-width="1" opacity=".6"/>'
-           f'{wheel(82)}{wheel(302)}</g>',
-           f'<text x="{x0 - 22}" y="{y0 + 30}" font-family="{MONO}" font-size="14" fill="{c["dim"]}">'
-           f'original line art · no badges</text></g>']
-    motion = (".spk{animation:sp .6s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}"
-              ".road{animation:rd .8s linear infinite}@keyframes rd{to{stroke-dashoffset:32}}"
-              ".sl{animation:sl 1.1s linear infinite}" + "".join(f".l{i}{{animation-delay:-{i * .18:.2f}s}}"
-                                                                  for i in range(6))
-              + "@keyframes sl{from{transform:translateX(30px);opacity:0}30%{opacity:1}to{transform:translateX(-60px);"
-              "opacity:0}}.car{animation:cr 2.4s ease-in-out infinite}@keyframes cr{50%{translate:0 -1.5px}}")
-    return "".join(out), motion
+def _stargaze(c, theme):
+    svg, motion, static = asciiart.planet(P[3][0] + PW / 2, P[3][1] + 148, 66, "q", frames=16, period=10, size=7)
+    return f'<g id="stargaze" font-family="{MONO}">{svg}</g>', motion, static
 
 
 def build(theme: str, data: dict) -> dict:
@@ -167,11 +139,11 @@ def build(theme: str, data: dict) -> dict:
             _panel(0, "CHESS", "chess.com/member/venkatreacts", c, panel),
             _panel(1, "PIANO", "keys, chords, late-night practice", c, panel),
             _panel(2, "ART & CRAFT", "paint · paper · patience", c, panel),
-            _panel(3, "HYPERCAR GARAGE", "Koenigsegg Jesko · side profile", c, panel)]
+            _panel(3, "STARGAZING", "telescope nights · ascii render", c, panel)]
     ch, m1 = _chess(c, theme, data["chess_elo"])
     pi, m2 = _piano(c, theme)
     cr, m3, css3 = _craft(c, theme)
-    ga, m4 = _garage(c, theme)
+    ga, m4, css4 = _stargaze(c, theme)
     body += [ch, pi, cr, ga]
     x, y = 170, 556
     body.append(f'<text x="30" y="{y + 34}" font-family="{MONO}" font-size="14" letter-spacing="2" '
@@ -186,7 +158,7 @@ def build(theme: str, data: dict) -> dict:
                     f'{esc(lang["level"])}</text>')
         x += w + 10
     title = (f'Side quests: chess rated {data["chess_elo"]} with an opening playing out; a piano keyboard playing a '
-             f'short motif; art and craft with brush strokes painting in and an origami crane; a hypercar garage '
-             f'with Koenigsegg Jesko line art. Languages: '
+             f'short motif; art and craft with brush strokes painting in and an origami crane; a stargazing panel '
+             f'with a rotating ASCII ringed planet. Languages: '
              + ", ".join(f'{l["name"]} ({l["level"]})' for l in data["languages"]))
-    return {"eggs/sidequests": frame(W, H, "".join(body), css3, m1 + m2 + m3 + m4, title)}
+    return {"eggs/sidequests": frame(W, H, "".join(body), css3 + css4, m1 + m2 + m3 + m4, title)}

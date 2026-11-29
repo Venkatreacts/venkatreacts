@@ -44,7 +44,7 @@ class Readme(unittest.TestCase):
             self.assertIn(f"assets/papers/ijirt-{p['id']}-light.svg", README)
         for p in data["projects"]:
             self.assertIn(f"assets/dossier/{p['id'].lower()}-light.svg", README)
-        for a in ("assets/lab/lab-light.svg", "assets/neofetch/neofetch-light.svg", "assets/buttons/hire-light.svg",
+        for a in ("assets/hero/hero-light.svg", "assets/lab/lab-light.svg", "assets/neofetch/neofetch-light.svg",
                   "assets/dividers/03-light.svg"):
             self.assertIn(a, README)
 

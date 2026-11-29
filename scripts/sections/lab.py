@@ -1,7 +1,7 @@
 """Venky's Lab: an original pixel-art room (200x112 grid, 5 px per pixel).
 
 Night window + telescope, desk with code and telemetry monitors, Venky from behind in a plaid shirt, upright piano
-with floating notes, easel, shelf with rocket / satellite / hypercar models, Jesko poster, chess table, string lights.
+with floating notes, easel, shelf with rocket / satellite models, star-chart poster, chess table, string lights.
 """
 import math
 
@@ -115,15 +115,13 @@ def _telescope(px, k):
 
 
 def _wall_art(px, k):
-    # Jesko poster (original side-profile pixel art, no badge)
-    px.obj("jesko").r(66, 8, 30, 22, k["frame"]).r(67, 9, 28, 20, "#0D1020")
-    for y, c in ((9, "#1B1440"), (13, "#2A1650"), (17, "#3A1A4A")):
-        px.r(67, y, 28, 4, c)
-    px.r(67, 25, 28, 4, "#15121E")
-    px.r(70, 21, 22, 2, k["saffron"]).r(69, 23, 25, 2, "#C4600F").r(75, 18, 10, 3, k["saffron"])
-    px.r(77, 18, 6, 2, "#22305A").r(88, 16, 5, 1, k["black"]).r(90, 17, 1, 4, k["black"])
-    px.r(71, 24, 4, 4, k["black"]).r(86, 24, 4, 4, k["black"]).r(72, 25, 2, 2, "#9AA3B8").r(87, 25, 2, 2, "#9AA3B8")
-    px.r(93, 22, 1, 1, "#FFF2C0").r(68, 20, 2, 1, "#5A4A8A").r(68, 23, 1, 1, "#5A4A8A")
+    # star-chart poster: constellation dots on navy, a saffron sun in the corner
+    px.obj("starchart").r(66, 8, 30, 22, k["frame"]).r(67, 9, 28, 20, "#0D1020")
+    for x, y in ((70, 12), (75, 15), (80, 13), (85, 18), (90, 14), (78, 22), (88, 25), (72, 26)):
+        px.r(x, y, 1, 1, k["white"])
+    for x, y in ((71, 13), (73, 14), (77, 14), (82, 15), (84, 17), (87, 16), (89, 15)):
+        px.r(x, y, 1, 1, "#3A4A80")
+    px.r(91, 10, 3, 3, k["saffron"]).r(92, 11, 1, 1, "#FFF2C0")
     # pinned star map + patches
     px.obj("map").r(100, 10, 22, 16, k["parch"]).r(100, 25, 22, 1, k["parch2"]).r(110, 9, 2, 2, k["red"])
     for x, y in ((103, 22), (106, 20), (109, 19), (112, 16), (115, 14), (118, 13)):
@@ -236,10 +234,6 @@ def _shelf(px, k):
     px.r(147, 23, 2, 1, k["saffron"])
     px.r(157, 24, 3, 4, k["gold"]).r(153, 25, 4, 2, k["cyan"]).r(160, 25, 4, 2, k["cyan"]).r(157, 22, 2, 2, k["white"])
     px.r(158, 28, 1, 2, k["steel"])
-    # hypercar model (low wedge, rear wing)
-    px.r(167, 27, 16, 2, k["saffron"]).r(166, 28, 18, 1, "#C4600F").r(171, 25, 7, 2, k["glass"])
-    px.r(181, 24, 3, 1, k["black"]).r(182, 25, 1, 2, k["black"]).r(168, 29, 3, 1, k["black"])
-    px.r(178, 29, 3, 1, k["black"]).r(183, 27, 1, 1, "#FFF2C0")
     # origami crane
     px.r(189, 26, 5, 1, k["paper"]).r(190, 25, 3, 1, k["paper"]).r(191, 22, 1, 3, k["paper"])
     px.r(192, 21, 1, 1, k["paper"]).r(188, 27, 7, 1, "#CFC8B6").r(194, 26, 1, 1, k["red"])
@@ -319,6 +313,6 @@ def build(theme: str, data: dict) -> dict:
     )
     title = ("Venky's Lab, an original pixel-art room at night: a telescope at the window, a desk with code and "
              "telemetry on two monitors, Venky typing in a plaid shirt, an upright piano with floating notes, an "
-             "easel mid-painting, a shelf with rocket, satellite and hypercar models, a Jesko poster, a chess table "
+             "easel mid-painting, a shelf with rocket and satellite models, a star-chart poster, a chess table "
              "and blinking string lights.")
     return {"lab/lab": frame(W, H, body, css, motion, title)}

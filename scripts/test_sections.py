@@ -14,9 +14,8 @@ class HeroButtons(unittest.TestCase):
     def test_hero_contains_name_and_pad(self):
         for t in ("dark", "light"):
             s = asset("hero/hero", t)
-            self.assertIn('class="t-name', s)
-            self.assertIn("PAD 9¾", s)
-            self.assertIn("T-3", s)
+            self.assertIn('class="name"', s)
+            self.assertIn("Venkatanathan O R V", s)
             self.assertIn("AI/ML · Research · Space Systems", s)
 
     def test_buttons_size(self):

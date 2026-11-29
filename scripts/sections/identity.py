@@ -58,7 +58,7 @@ def build(theme: str, data: dict) -> dict:
         ("papers", f'{len(data["papers"])} IJIRT · 2026 · co-author'),
         ("wins", f"{wins} hackathon wins · HackerRank silver"),
         ("langs", " · ".join(data["stack"]["Languages"])),
-        ("hobbies", f'piano · art & craft · chess {data["chess_elo"]} · cars'),
+        ("hobbies", f'piano · art & craft · chess {data["chess_elo"]} · stargazing'),
         ("status", "open to internships · AI/ML · CV · robotics"),
     ]
     x0 = 400
@@ -102,6 +102,6 @@ def build(theme: str, data: dict) -> dict:
               ".cur{animation:cu 1s steps(1) infinite}@keyframes cu{50%{opacity:0}}"
               ".st1{animation:tw 4s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}")
     title = (f"neofetch card for venky@srmist: {e['degree']}, {e['class_of']}; papers: {len(data['papers'])} IJIRT "
-             f"(co-author); hobbies piano, art and craft, chess, hypercars; status: open to internships. A dotted "
+             f"(co-author); hobbies piano, art and craft, chess, stargazing; status: open to internships. A dotted "
              f"telescope slowly tracks a star.")
     return {"neofetch/neofetch": frame(W, H, "".join(body), css, motion, title)}
