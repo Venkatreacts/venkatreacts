@@ -61,13 +61,14 @@ class V2(unittest.TestCase):
 
     def test_hero_v2(self):
         s = self.dark["hero/hero"]
-        self.assertTrue({"orbiter", "tank", "boosters", "tower", "colony", "station", "rover", "sats",
-                         "beacon"} <= ids(s))
-        self.assertIn("OPEN FOR INTERNSHIPS", texts(s))
+        self.assertGreaterEqual(s.count('class="frh f'), 24)  # rotating ASCII planet frames
+        self.assertIn("█", s)  # block-letter name banner
+        self.assertIn("open for internships", texts(s))
+        self.assertIn("AI/ML · Research · Space Systems", texts(s))
 
     def test_lab(self):
         s = self.dark["lab/lab"]
-        self.assertTrue({"telescope", "piano", "jesko", "easel", "desk", "window", "lights", "chess",
+        self.assertTrue({"telescope", "piano", "starchart", "easel", "desk", "window", "lights", "chess",
                          "notebook"} <= ids(s))
 
     def test_identity(self):
@@ -99,9 +100,18 @@ class V2(unittest.TestCase):
             for it in items:
                 self.assertIn(it, t)
 
+    def test_no_cars_anywhere(self):
+        import re
+        from test_build import ROOT
+        bad = re.compile(r"Jesko|Koenigsegg|hypercar|cars", re.I)
+        for th in (self.dark, self.light):
+            for k, s in th.items():
+                self.assertIsNone(bad.search(s), k)
+        self.assertIsNone(bad.search((ROOT / "README.md").read_text(encoding="utf-8")))
+
     def test_notebook_and_sidequests(self):
         self.assertIn("gothic", ids(self.dark["eggs/notebook"]))
-        self.assertTrue({"chess", "piano", "craft", "garage"} <= ids(self.dark["eggs/sidequests"]))
+        self.assertTrue({"chess", "piano", "craft", "stargaze"} <= ids(self.dark["eggs/sidequests"]))
 
     def test_v2_svgs_valid_both_themes(self):
         big = ("hero/", "lab/")
