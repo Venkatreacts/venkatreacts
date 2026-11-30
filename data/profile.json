@@ -1,0 +1,150 @@
+{
+  "name": "Venkatanathan O R V",
+  "short": "Venky",
+  "login": "Venkatreacts",
+  "tagline": "AI/ML · Research · Space Systems",
+  "location": "Chennai, India",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/venkatreacts",
+    "x": "https://x.com/Venkatreacts",
+    "email": "vo6649@srmist.edu.in",
+    "resume": "assets/docs/Venkatanathan-ORV-Resume.pdf",
+    "chess": "https://www.chess.com/member/venkatreacts",
+    "paper": "https://ijirt.org/publishedpaper/IJIRT205542_PAPER.pdf"
+  },
+  "education": {
+    "school": "SRM Institute of Science and Technology",
+    "short": "SRMIST",
+    "degree": "B.Tech CSE (AI & ML)",
+    "years": "2024–2028",
+    "year_label": "3rd year",
+    "class_of": "SRMIST '28",
+    "start": "2024-08-01"
+  },
+  "now": [
+    "multimodal deep learning for early cardiovascular-risk prediction (XAI)",
+    "UROP: AI depth completion, sparse sensors to dense depth maps"
+  ],
+  "projects": [
+    {"id": "VNK-01", "name": "Noise Trap", "kind": "Scientific computing · NASA data",
+     "question": "Can a detected climate trend survive autocorrelation-aware testing?",
+     "metric": "32.0% → 3.8% false alarms", "metric_note": "usual test vs corrected method, documented simulation",
+     "tech": "Python · Statistics · NASA POWER / Giovanni · MCP",
+     "live": "https://noise-trap.vercel.app", "repo": "https://github.com/Venkatreacts/astronomy-of-the-arcane",
+     "glyph": "wave"},
+    {"id": "VNK-02", "name": "Q-DRIFT", "kind": "Quantum machine learning",
+     "question": "Adapt anomaly detection when spacecraft telemetry drifts.",
+     "metric": "drift-aware quantum kernels", "metric_note": "online drift detection + encoding library",
+     "tech": "Quantum ML · PennyLane · ADWIN · Telemetry",
+     "live": "https://qdrift-console.vercel.app", "repo": "https://github.com/Venkatreacts/Q-DRIFT",
+     "glyph": "qubit"},
+    {"id": "VNK-03", "name": "BikeCast", "kind": "Time-series ML",
+     "question": "Explore demand patterns for shared urban mobility.",
+     "metric": "HMM · Kalman · ensemble leaderboard", "metric_note": "tested, reproducible model checks",
+     "tech": "Python · Streamlit · HMM · Kalman · Ensembles",
+     "live": "https://bikecast.streamlit.app", "repo": "https://github.com/Venkatreacts/bikecast",
+     "glyph": "wheel"},
+    {"id": "VNK-04", "name": "PlaceGuard", "kind": "Network security · Systems",
+     "question": "Design a resilient, zero-trust campus placement network.",
+     "metric": "11 tested scenarios", "metric_note": "two sites · VLANs · IPsec · isolated IoT",
+     "tech": "Cisco Packet Tracer · IPsec · VLAN · Firewalls",
+     "live": "", "repo": "https://github.com/Venkatreacts/PlaceGuard-CN-Project",
+     "glyph": "shield"},
+    {"id": "VNK-05", "name": "Crop Disease Detection", "kind": "Computer vision · SIH'25",
+     "question": "Diagnose crop disease from a single leaf photo, fast enough for the field.",
+     "metric": "92% accuracy · <2 s / image", "metric_note": "10+ classes · 5,000+ leaf images",
+     "tech": "Python · Computer Vision · Streamlit · SQLite",
+     "live": "", "repo": "", "classified": true, "glyph": "leaf"},
+    {"id": "VNK-06", "name": "EMI Risk Prediction", "kind": "ML · Systems in C++",
+     "question": "Flag borrowers drifting toward EMI default before it happens.",
+     "metric": "0.88 AUC-ROC", "metric_note": "25% faster features · 15% fewer false flags",
+     "tech": "C++ · Machine Learning · Data Structures · Statistics",
+     "live": "", "repo": "", "classified": true, "glyph": "gauge"}
+  ],
+  "research": [
+    {"tag": "IJIRT · 2026", "title": "Humanoid AI maturity",
+     "lines": ["Gradient Boosting F1 0.930 ± 0.086", "90.9% test accuracy · RF R² 0.615"]},
+    {"tag": "NASA · 2026", "title": "Citizen science",
+     "lines": ["Ongoing NASA-supported project", "data analysis + observations"]},
+    {"tag": "ISRO IRSS · COURSE", "title": "AI/ML for geodata",
+     "lines": ["Geodata analysis", "image processing"]},
+    {"tag": "UROP · 2026", "title": "Depth completion",
+     "lines": ["Sparse sensors → dense depth", "for digital-twin systems"]}
+  ],
+  "awards": [
+    {"label": "BlockQuest AI", "result": "WINNER", "tier": "winner"},
+    {"label": "Robotics Hack SRMIST'26", "result": "WINNER", "tier": "winner"},
+    {"label": "HackerRank Orchestrate'26", "result": "SILVER", "tier": "medal"},
+    {"label": "GDG DevFest", "result": "TOP 5", "tier": "top"},
+    {"label": "Seismo Hack 1.0", "result": "TOP 15", "tier": "top"},
+    {"label": "GSSoC'26 · Agentic AI", "result": "CONTRIBUTOR", "tier": "participant"},
+    {"label": "Smart India Hack'25", "result": "INTERNAL", "tier": "participant"}
+  ],
+  "certs": [
+    "NVIDIA DLI · Building RAG Agents with LLMs (2026)",
+    "ISRO IRSS · AI/ML for Geodata Analysis, Image Processing",
+    "Oracle · Agentic AI Foundations",
+    "Anthropic · AI Fluency, Model Context Protocol",
+    "NPTEL · OOP Fundamentals (Elite Silver), Java, DBMS, DAA, Intro to ML",
+    "HackerRank · Software Engineer Intern",
+    "Embedded Linux · Prof. Po-Ming Lee (Taiwan) at SRMIST"
+  ],
+  "roles": [
+    "Undergraduate Researcher · Multimodal AI, Medical Imaging, XAI (Aug 2026–)",
+    "Technical Developer · Futuristic AI Society of Technology, NVIDIA student program (Oct 2025–)",
+    "R&D Member · IEEE SRMIST (Feb 2026–)",
+    "R&D / Technical · CINTEL, Computational Intelligence (Aug 2025–)",
+    "Technical Member · HackerRank Campus Crew (Feb 2026–)",
+    "Avionics · Team SCOUTs, SRM Rocketry & Aeromodelling (2024–25)"
+  ],
+  "stack": {
+    "Languages": ["C", "C++", "Python", "Java", "Swift", "SQL"],
+    "ML / AI": ["PyTorch", "TensorFlow", "OpenCV", "LangChain", "RAG", "NLP"],
+    "Web": ["MERN", "REST APIs", "Streamlit", "React"],
+    "Robotics": ["Embedded C", "ROS", "Arduino", "Avionics"],
+    "Tools": ["Git", "Linux", "CUDA", "AutoCAD", "UI/UX"],
+    "Frontier": ["Qiskit", "Quantum ML", "Genetic Algos", "Agentic AI"]
+  },
+  "languages": [
+    {"name": "English", "level": "professional"},
+    {"name": "தமிழ்", "level": "native"},
+    {"name": "हिन्दी", "level": "professional"},
+    {"name": "日本語", "level": "N5"},
+    {"name": "Deutsch", "level": "elementary"},
+    {"name": "Français", "level": "elementary"}
+  ],
+  "internship": "Open to internships: AI/ML research, computer vision, robotics & space tech, remote or on-site.",
+  "papers": [
+    {"id": "205542", "short": "Humanoid AI maturity",
+     "title": "Predicting AI Maturity and Commercial Readiness of Humanoid Robotic Systems",
+     "data": "52 platforms · 68 features", "metric": "F1 0.930", "metric_long": "Gradient Boosting weighted F1 0.930 ± 0.086 · 90.9% test accuracy",
+     "extra": "6 robot archetypes", "chart": "bars",
+     "pdf": "https://ijirt.org/publishedpaper/IJIRT205542_PAPER.pdf"},
+    {"id": "205543", "short": "AI exposure & mental growth",
+     "title": "AI Exposure and Human Mental-Growth Trajectories",
+     "data": "52,000 records · 9 regions", "metric": "99.71% val acc", "metric_long": "Logistic Regression 99.71% validation accuracy · macro-F1 0.9973",
+     "extra": "SHAP: wellbeing, social interaction, EI", "chart": "curve",
+     "pdf": "https://ijirt.org/publishedpaper/IJIRT205543_PAPER.pdf"},
+    {"id": "205545", "short": "AI specialization from skills",
+     "title": "Predicting AI Specialization Domains from Practitioner Skills",
+     "data": "30,000 profiles · 10 classes", "metric": "AUC 0.9352", "metric_long": "LightGBM 83.67% test accuracy · macro ROC-AUC 0.9352",
+     "extra": "leakage-controlled · SHAP", "chart": "roc",
+     "pdf": "https://ijirt.org/publishedpaper/IJIRT205545_PAPER.pdf"}
+  ],
+  "journal": "IJIRT · Vol 13 · Issue 1 · June 2026",
+  "chess_elo": 1900,
+  "journey": [
+    {"when": "2024", "label": "SRMIST"},
+    {"when": "2024–25", "label": "SCOUTs avionics"},
+    {"when": "2025", "label": "CINTEL · FAST/NVIDIA"},
+    {"when": "2026", "label": "IEEE · HackerRank"},
+    {"when": "2026", "label": "NASA · IJIRT paper"},
+    {"when": "Aug 2026", "label": "Research internship"}
+  ],
+  "rules": [
+    "The model whose name is written here shall be validated on held-out data.",
+    "A metric not reproduced within 40 runs is not a result.",
+    "Any claim written without its limitations shall not take effect.",
+    "The notebook cannot be used to overfit. It has been tried."
+  ]
+}
